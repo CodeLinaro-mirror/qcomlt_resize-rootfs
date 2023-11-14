@@ -1,17 +1,17 @@
-Source: 96boards-tools
+Source: resize-rootfs
 Section: utils
 Priority: optional
-Maintainer: Ricardo Salveti <ricardo.salveti@linaro.org>
+Maintainer: Dmitry Baryshkov <dmitry.baryshkov@linaro.org>
 Uploaders: Fathi Boudra <fathi.boudra@linaro.org>
-Build-Depends: debhelper (>= 9), dh-systemd
-Standards-Version: 3.9.6
-Vcs-Git: https://github.com/96boards/96boards-tools.git
-Homepage: https://github.com/96boards/96boards-tools
+Build-Depends: debhelper-compat (= 12)
+Standards-Version: 4.6.2
+Vcs-Git: https://git.codelinaro.org/linaro/qcomlt/resize-rootfs.git
+Homepage: https://git.codelinaro.org/linaro/qcomlt/resize-rootfs
 
-Package: 96boards-tools-common
+Package: resize-rootfs
 Architecture: all
 Pre-Depends: ${misc:Pre-Depends}
 Depends: gdisk, parted, ${misc:Depends}
-Description: common files used by 96boards
- This package provides configuration and tools used to help
- bringing a common user experience across different 96Boards.
+Description: resize rootfs on first boot
+ This package provides a helper to enlarge the root filesystem
+ on the first boot.

@@ -5,7 +5,10 @@
 #export DH_VERBOSE=1
 
 %:
-	dh $@ --fail-missing --with=systemd
+	dh $@
 
-override_dh_systemd_start:
-	dh_systemd_start -p96boards-tools-common --no-start resize-helper.service
+override_dh_missing:
+	dh_missing --fail-missing
+
+#override_dh_systemd_start:
+#	dh_systemd_start --no-start resize-helper.service

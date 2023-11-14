@@ -1,14 +1,11 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: 96Boards Tools
-Upstream-Contact: Ricardo Salveti <ricardo.salveti@linaro.org>
-Source: https://github.com/96boards/96boards-tools
+Upstream-Name: resize-rootfs
+Upstream-Contact: Dmitry Baryshko <dmitry.baryshkov@linaro.org>
+Source: https://git.codelinaro.org/linaro/qcomlt/resize-rootfs.git
 
-Files: 70-96boards-common.rules
+Files: *
 Copyright: 2015 Linaro
-License: GPL-2+
-
-Files: zz-copy-devicetree
-Copyright: 2016 Linaro
+           2015 Fathi Boudra <fathi.boudra@linaro.org>
 License: GPL-2+
 
 Files: resize-helper*
